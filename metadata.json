@@ -1,0 +1,6 @@
+{
+  "name": "IndusBridge — India to USA Global Selling Guide",
+  "description": "Independent cross-border e-commerce advisory and seller readiness platform helping Indian businesses expand to US marketplaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
